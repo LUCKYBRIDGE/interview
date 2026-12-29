@@ -5,7 +5,7 @@
   const interview = host === 'luckybridge.github.io' && location.pathname === '/interview/workroom.html';
   const base = interview ? '/interview/' : host === 'santa.knolquiz.com' ? '/web/' : '/';
   const home = () => interview
-    ? !document.documentElement.hidden && location.search === '?view=both' && location.hash === '#personal'
+    ? !document.documentElement.hidden && ['', '?view=both'].includes(location.search) && location.hash === '#personal'
     : ['/', '/index.html'].includes(location.pathname) && !location.search &&
       (!location.hash || (host === 'rollingpaper.knolquiz.com' && location.hash === '#/'));
   if (window !== window.top || !home() || (!interview && !/^(?:[a-z]+\.)?knolquiz\.com$/.test(host))) return;
