@@ -5,9 +5,10 @@
 <meta name="theme-color" content="#f4faf6">
 <meta name="description" content="우리 주변의 문제를 생각하고, 32명의 AI 인터뷰 상대에게 질문해 보세요.">
 <title>놀토의: 우리 주변의 문제를 토의해요 · 보행 안전과 소음</title>
+<script src="assets/class-entry.js?v=20261229-1"></script>
 <script>
 // The home opens the workbench; embedded and standalone research stay as materials.
-if (window.parent === window && !new URLSearchParams(location.search).has('explore') && !new URLSearchParams(location.search).has('embed') && ['', '#home'].includes(location.hash)) {
+if (!document.documentElement.hidden && window.parent === window && !new URLSearchParams(location.search).has('explore') && !new URLSearchParams(location.search).has('embed') && ['', '#home'].includes(location.hash)) {
   location.replace('workroom.html?view=both#personal');
 }
 </script>
